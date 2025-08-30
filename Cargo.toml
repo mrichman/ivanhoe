@@ -2,11 +2,11 @@
 name = "Ivanhoe"
 version = "0.1.0"
 edition = "2024"
-authors = ["Your Name <your.email@example.com>"]
+authors = ["Mark Richman <mark@markrichman.com>"]
 description = "A feature-rich Rust GUI application that provides a ChatGPT-like interface using Amazon Bedrock with Claude 3.5 Sonnet"
 license = "MIT"
-repository = "https://github.com/yourusername/ivanhoe"
-homepage = "https://github.com/yourusername/ivanhoe"
+repository = "https://github.com/mrichman/ivanhoe"
+homepage = "https://github.com/mrichman/ivanhoe"
 keywords = ["gui", "chat", "ai", "bedrock", "claude"]
 categories = ["gui", "command-line-utilities"]
 readme = "README.md"
