@@ -1,0 +1,27 @@
+[package]
+name = "Ivanhoe"
+version = "0.1.0"
+edition = "2024"
+authors = ["Your Name <your.email@example.com>"]
+description = "A feature-rich Rust GUI application that provides a ChatGPT-like interface using Amazon Bedrock with Claude 3.5 Sonnet"
+license = "MIT"
+repository = "https://github.com/yourusername/ivanhoe"
+homepage = "https://github.com/yourusername/ivanhoe"
+keywords = ["gui", "chat", "ai", "bedrock", "claude"]
+categories = ["gui", "command-line-utilities"]
+readme = "README.md"
+
+[dependencies]
+arboard = "3.4"
+aws-config = "1.8"
+aws-sdk-bedrockruntime = "1.105"
+base64 = "0.22"
+eframe = "0.32.1"
+egui = "0.32.1"
+image = "0.25"
+pulldown-cmark = "0.13.0"
+rfd = "0.15.4"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+syntect = "5.2"
+tokio = { version = "1.47", features = ["full"] }
