@@ -59,20 +59,16 @@ impl ChatApp {
             }
         }
         
-        #[cfg(target_os = "windows")]
+        #[cfg(any(target_os = "windows", target_os = "linux"))]
         {
-            // Default to dark theme on Windows
-            return true;
+            // Default to dark theme on Windows and Linux
+            true
         }
-        
-        #[cfg(target_os = "linux")]
+        #[cfg(not(any(target_os = "windows", target_os = "linux")))]
         {
-            // Default to dark theme on Linux
-            return true;
+            // Default to light theme on other platforms
+            false
         }
-        
-        // Default to light theme if detection fails
-        false
     }
 
     fn current_session_mut(&mut self) -> &mut ChatSession {
